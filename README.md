@@ -20,7 +20,7 @@ Currently, I'm focused on becoming a professional **ASP.NET Core Backend Develop
 **cloud technologies** and **DevOps**.
 
 - 🔭 Currently building production-style backend systems with **Clean Architecture**
-- 🌱 Currently learning **Microservices, System Design, CI/CD, Kubernetes & Angular**
+- 🌱 Currently learning **Microservices, System Design, CI/CD, Kubernetes**
 - 🤝 Open to collaborating on **.NET backend & open-source** projects
 
 ---
