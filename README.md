@@ -1,9 +1,7 @@
-<h1 align="center">Hi there, I'm Ahmed Elwan 👋</h1>
+<h1 align="center"> Ahmed Elwan 👋</h1>
 <h3 align="center">Backend Developer | ASP.NET </h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2EA043&center=true&vCenter=true&width=600&lines=Backend+Developer+%40+.NET+%2F+ASP.NET+Core;Building+Scalable%2C+Clean+Architecture+APIs;Learning+Microservices+%26+System+Design;Mechatronics+Engineer+turned+Software+Engineer" alt="Typing SVG" />
-</p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ahmed-elwan-052ab6252/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -24,7 +22,6 @@ Currently, I'm focused on becoming a professional **ASP.NET Core Backend Develop
 - 🔭 Currently building production-style backend systems with **Clean Architecture**
 - 🌱 Currently learning **Microservices, System Design, CI/CD, Kubernetes & Angular**
 - 🤝 Open to collaborating on **.NET backend & open-source** projects
-- ⚡ Fun fact: I went from building an autonomous robot 🤖 to building APIs 💻
 
 ---
 
