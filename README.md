@@ -107,27 +107,27 @@ My strong foundation in **C, C++, and embedded software** gives me a solid low-l
  
 ## 📌 Featured Projects
  
-### 🛒 [ShopHub – E-Commerce Web API](https://github.com/YOUR-GITHUB/shophub)
+### 🛒 [ShopHub – E-Commerce Web API](https://github.com/AhmedElwaan/ShopHub)
 An e-commerce RESTful API built with **ASP.NET Core Web API** and **Onion Architecture**.
 - ASP.NET Core Identity + JWT authentication with access & refresh token management
 - Redis for fast shopping basket storage
 - Entity Framework Core + SQL Server for product management and data access
 - Containerized with Docker & Docker Compose and deployed on **AWS EC2**
  
-### 👥 [Employee Management System](https://github.com/YOUR-GITHUB/employee-management-system)
+### 👥 [Employee Management System](https://github.com/AhmedElwaan/Employee-Management-System)
 A layered web application built with **ASP.NET Core MVC**, EF Core, and SQL Server.
 - CRUD for employees and departments, authentication and role-based authorization with ASP.NET Core Identity
 - Repository & Unit of Work patterns, AutoMapper, and strongly typed view models
 - Password recovery, email notifications, and EF Core migrations
 - Responsive Razor UI with Bootstrap, jQuery, and client-side validation
  
-### ☁️ [AWS Multi-Environment Infrastructure Automation](https://github.com/YOUR-GITHUB/aws-multi-environment-infra)
+### ☁️ [AWS Multi-Environment Infrastructure Automation](https://github.com/AhmedElwaan/infra-multi-environment)
 Bash + AWS CLI automation for isolated **Development, QC, and Production** environments.
 - Provisions VPCs, public/private subnets, Internet Gateways, route tables, and Security Groups
 - Environment-specific config files and a reusable provisioning script
 - Validated across environments for consistent, isolated infrastructure
  
-### 🤖 [Autonomous Lawnmower Robot](https://github.com/YOUR-GITHUB/autonomous-lawnmower-robot)
+### 🤖 [Autonomous Lawnmower Robot]
 Graduation project (graded *Excellent*) focused on autonomous outdoor navigation.
 - ROS · Raspberry Pi · Arduino Mega · LiDAR · SLAM · Navigation Stack
  
